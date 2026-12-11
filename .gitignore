@@ -1,0 +1,7 @@
+# screen recordings (too large for GitHub; GIFs/screens live in docs/media)
+*.mov
+*.mp4
+.DS_Store
+__pycache__/
+*.blend1
+node_modules/
